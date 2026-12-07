@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quiz-from-notes"
+version = "0.1.0"
+description = "Turn Markdown study notes into a self-contained interactive multiple-choice quiz HTML page"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gamttae" }]
+
+[project.scripts]
+quiz-from-notes = "quiz_from_notes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
