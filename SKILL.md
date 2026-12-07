@@ -1,6 +1,6 @@
 ---
 name: quiz-from-notes
-description: Turn study notes (Markdown) into a self-contained interactive multiple-choice quiz HTML page: instant right/wrong feedback, a final score, and a retry button. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when studying for an exam, when notes need to become practice questions, or when a quiz page is needed with no server and no dependencies.
+description: "Turn study notes (Markdown) into a self-contained interactive multiple-choice quiz HTML page: instant right/wrong feedback, a final score, and a retry button. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when studying for an exam, when notes need to become practice questions, or when a quiz page is needed with no server and no dependencies."
 ---
 
 # Quiz from notes
