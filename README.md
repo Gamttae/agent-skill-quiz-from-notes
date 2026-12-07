@@ -75,8 +75,7 @@ notes.
 
 ## Development
 
-Tests need pytest (`pip install pytest`); `python -m unittest` finds
-0 tests because the suite is plain test functions, not unittest.TestCase classes.
+Run the tests with `python -m unittest discover -s tests` (22 tests) or pytest (`pip install pytest`). Plain `python -m unittest` finds 0 tests because `tests/` has no `__init__.py`.
 
 ```bash
 python -m pytest          # 22 tests
